@@ -1,80 +1,1012 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kevin Cortez | Portafolio</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f6f9;
-            color: #333;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-        }
-        .card {
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-            max-width: 550px;
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-        }
-        h1 {
-            color: #2c3e50;
-            margin-bottom: 5px;
-        }
-        h2 {
-            font-size: 1.1em;
-            color: #27ae60;
-            margin-bottom: 20px;
-            font-weight: 600;
-        }
-        p {
-            line-height: 1.6;
-            color: #555;
-            margin-bottom: 25px;
-        }
-        .skills-container {
-            margin-top: 20px;
-        }
-        .skill-tag {
-            display: inline-block;
-            background: #ecf0f1;
-            padding: 6px 14px;
-            margin: 4px;
-            border-radius: 20px;
-            font-size: 0.85em;
-            color: #2980b9;
-            font-weight: 500;
-        }
-    </style>
+
+    <title>Kevin Yahir Cortez Morales | Página Personal</title>
+    <meta name="description"
+        content="Carta de presentación profesional de Kevin Yahir Cortez Morales, estudiante de la Licenciatura en Tecnologías de Información en las Organizaciones dentro de la Facultad de Negocios y Tecnologías. perteneciente a la Universidad Veracruzana.">
+    <meta name="author" content="Kevin Yahir Cortez Morales">
+
+    <link rel="icon" type="image/jpeg" href="imagenes/logo-yc.jpg">
+    <link rel="apple-touch-icon" href="imagenes/logo-yc.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+
 <body>
 
-    <div class="card">
-        <h1>Kevin Yahir Cortez Morales</h1>
-        <h2>Licenciatura en Tecnologías de Información en las Organizaciones</h2>
-        <p>
-            ¡Hola! Esta es una página de presentación inicial diseñada para probar el flujo de trabajo y los despliegues automáticos desde Visual Studio Code utilizando Git. 
-            Actualmente estudio en la Universidad Veracruzana y me enfoco en el desarrollo de soluciones tecnológicas y arquitecturas de software.
-        </p>
-        
-        <div class="skills-container">
-            <span class="skill-tag">Desarrollo Full-Stack</span>
-            <span class="skill-tag">Bases de Datos</span>
-            <span class="skill-tag">Administración Linux</span>
-            <span class="skill-tag">Proyectos IoT</span>
+    <header class="site-header" id="header">
+        <div class="container header-container">
+
+            <a href="#inicio" class="brand-link" aria-label="Ir al inicio">
+                <span class="brand-mark" aria-hidden="true">
+                    <img src="imagenes/logo-yc.jpg" alt="Logo YC" class="brand-logo-img">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">Yahir Cortez</span>
+                    <span class="brand-sub">Lic. Tecnologías de Inf. en las Org.</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" aria-label="Navegación principal">
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+                    <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+                    <li><a href="#distinciones" class="nav-link">Distinciones</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button id="mobile-nav-toggle" class="mobile-nav-toggle" type="button" aria-label="Abrir menú de navegación"
+                aria-expanded="false" aria-controls="nav-menu">
+                <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <section class="intro-section" id="inicio">
+            <div class="container intro-container">
+
+                <h1 class="intro-title">Kevin Yahir Cortez Morales</h1>
+                <p class="intro-degree">
+                    Licenciado en Tecnologías de Información en las Organizaciones
+                    <span class="degree-sep" aria-hidden="true">·</span>
+                </p>
+
+                <p class="intro-lead">
+                    Enfocado en la propuesta, desarrollo y mantenimiento de
+                    soluciones tecnológicas, arquitecturas de software, redes, bases de datos y proyectos aplicados a
+                    las organizaciones. Continúa en el sitio para conocer más a cerca de mi.
+                </p>
+
+                <div class="intro-actions">
+                    <a href="#experiencia" class="btn btn-primary">
+                        <span>Explorar experiencia</span>
+                        <svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+
+                    <a href="documentos/cv-yahir-cortez.pdf" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline">
+                        <svg width="17" height="17" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                        <span>Currículum (PDF)</span>
+                    </a>
+
+                    <a href="#contacto" class="btn btn-ghost">
+                        <span>Contacto directo</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="sobre-mi">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-kicker">Perfil</span>
+                    <h2 class="section-title">Sobre mí</h2>
+                    <p class="section-subtitle">
+                        Información personal, formación universitaria, enfoque profesional y principales habilidades
+                        técnicas y organizacionales.
+                    </p>
+                </div>
+
+                <div class="about-layout">
+
+                    <div class="about-media-col">
+
+                        <figure class="profile-frame">
+                            <img src="imagenes/YoAcademico.jpeg" alt="Fotografía personal de Kevin Yahir Cortez Morales"
+                                class="profile-photo" loading="lazy">
+                            <figcaption class="profile-caption">
+                                Kevin Yahir Cortez Morales
+                                <span>Lic. en Tecnologías de Información en las Organizaciones</span>
+                            </figcaption>
+                        </figure>
+
+                        <div class="credential-card credential-card-compact">
+                            <div class="credential-header">
+                                <h3 class="credential-title">Constancia de Avance Crediticio</h3>
+                                <p class="credential-desc">
+                                    Documento emitido por la Universidad Veracruzana. Haz clic en la imagen para
+                                    ampliarla.
+                                </p>
+                            </div>
+
+                            <button type="button" class="credential-preview-btn open-lightbox-btn"
+                                data-lightbox-src="imagenes/AvanceCrediticio.jpg"
+                                data-lightbox-title="Constancia de Avance Crediticio — Universidad Veracruzana"
+                                aria-label="Ampliar constancia de avance crediticio">
+                                <img src="imagenes/AvanceCrediticio.jpg"
+                                    alt="Constancia de avance crediticio en formato JPG" class="credential-img"
+                                    loading="lazy">
+                                <span class="preview-hint">
+                                    <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                        aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+                                    </svg>
+                                    <span>Ampliar</span>
+                                </span>
+                            </button>
+
+                            <div class="credential-footer">
+                                <button type="button" class="btn btn-outline btn-sm open-lightbox-btn"
+                                    data-lightbox-src="imagenes/AvanceCrediticio.jpg"
+                                    data-lightbox-title="Constancia de Avance Crediticio — Universidad Veracruzana">
+                                    Ver completa
+                                </button>
+                                <a href="imagenes/AvanceCrediticio.jpg" target="_blank" rel="noopener noreferrer"
+                                    class="text-link">
+                                    Abrir
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="about-content-col">
+
+                        <div class="about-bio">
+                            <p>
+                                Soy <strong>Kevin Yahir Cortez Morales</strong>, estudiante de la <strong>Licenciatura
+                                    en Tecnologías de Información en las Organizaciones</strong> en la
+                                <strong>Universidad Veracruzana</strong>. Mi formación académica se orienta a la
+                                integración de sistemas de información, análisis de necesidades organizacionales y
+                                desarrollo de soluciones tecnológicas confiables, bien documentadas y fáciles de
+                                mantener.
+                            </p>
+                            <p>
+                                Cuento con experiencia práctica en desarrollo de software, diseño y gestión de bases de
+                                datos, administración de entornos Linux e implementación de proyectos IoT. Busco
+                                integrarme a un equipo donde pueda aportar rigor técnico, aprendizaje continuo y
+                                compromiso en cada etapa del proyecto.
+                            </p>
+                        </div>
+
+                        <dl class="personal-facts">
+                            <div class="fact-card">
+                                <dt>Formación educativa</dt>
+                                <dd>Lic. en Tecnologías de Información en las Organizaciones · Universidad Veracruzana
+                                </dd>
+                            </div>
+                            <div class="fact-card">
+                                <dt>Ubicación</dt>
+                                <dd>Orizaba, Veracruz, México · Presencial / Remoto</dd>
+                            </div>
+                            <div class="fact-card">
+                                <dt>Idiomas</dt>
+                                <dd>Español (Nativo), Inglés (Nivel B1)</dd>
+                            </div>
+                            <div class="fact-card">
+                                <dt>Disponibilidad</dt>
+                                <dd>Tiempo completo / Proyectos</dd>
+                            </div>
+                        </dl>
+
+                        <div class="skills-block">
+                            <h3 class="subsection-title">Habilidades técnicas</h3>
+                            <div class="tag-list">
+                                <span class="tag tag-blue">Gestión de Proyectos</span>
+                                <span class="tag tag-blue">Bases de Datos (SQL)</span>
+                                <span class="tag tag-blue">Administración Linux</span>
+                                <span class="tag tag-blue">Proyectos IoT</span>
+                                <span class="tag tag-blue">HTML5 / CSS3 / JavaScript</span>
+                                <span class="tag tag-blue">Git &amp; GitHub</span>
+                                <span class="tag tag-blue">Arquitectura de Software</span>
+                            </div>
+
+                            <h3 class="subsection-title">Competencias profesionales</h3>
+                            <div class="tag-list">
+                                <span class="tag tag-green">Análisis y resolución de problemas</span>
+                                <span class="tag tag-green">Documentación técnica</span>
+                                <span class="tag tag-green">Trabajo colaborativo</span>
+                                <span class="tag tag-green">Comunicación efectiva</span>
+                                <span class="tag tag-green">Aprendizaje continuo</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section section-tinted" id="experiencia">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-kicker">02 · Práctica y desarrollo</span>
+                    <h2 class="section-title">Experiencia</h2>
+                    <p class="section-subtitle">
+                        Prácticas profesionales, colaboración internacional y proyectos desarrollados, cada uno
+                        respaldado con su documentación en formato <code>.pdf</code> o <code>.docx</code>.
+                    </p>
+                </div>
+
+                <div class="filter-bar" role="tablist" aria-label="Filtrar experiencia por categoría">
+                    <button class="filter-btn active" data-filter="all" type="button" role="tab"
+                        aria-selected="true">Todas</button>
+                    <button class="filter-btn" data-filter="practicas" type="button" role="tab"
+                        aria-selected="false">Prácticas</button>
+                    <button class="filter-btn" data-filter="internacional" type="button" role="tab"
+                        aria-selected="false">Internacional</button>
+                    <button class="filter-btn" data-filter="proyectos" type="button" role="tab"
+                        aria-selected="false">Proyectos</button>
+                </div>
+
+                <div class="cards-carousel" id="experience-carousel">
+
+                    <div class="carousel-stage">
+                        <button type="button" class="carousel-arrow carousel-prev" id="exp-prev-btn"
+                            aria-label="Ver experiencias anteriores" title="Anteriores">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                    d="M15 19l-7-7 7-7" />
+                            </svg>
+                        </button>
+
+                        <div class="experience-grid" id="experience-grid">
+
+                            <article class="exp-card" data-category="practicas">
+                                <div class="exp-card-top">
+                                    <span class="category-pill category-practicas">Prácticas</span>
+                                    <span class="exp-period">2025 – 2026</span>
+                                </div>
+
+                                <div class="exp-card-body">
+                                    <h3 class="exp-title">Prácticas Profesionales en Soporte y Desarrollo de TI</h3>
+                                    <p class="exp-org">Organización / Dependencia Receptora (Personalizar)</p>
+                                    <p class="exp-summary">
+                                        Participación en el análisis de requerimientos internos, mejora de módulos de
+                                        gestión de información y documentación de procesos operativos en áreas
+                                        administrativas.
+                                    </p>
+
+                                    <div class="exp-tags">
+                                        <span class="mini-tag">Desarrollo Web</span>
+                                        <span class="mini-tag">Bases de Datos</span>
+                                        <span class="mini-tag">Documentación</span>
+                                    </div>
+                                </div>
+
+                                <div class="exp-card-footer">
+                                    <div class="doc-attachments">
+                                        <a href="documentos/practicas-profesionales-reporte.pdf" target="_blank"
+                                            rel="noopener noreferrer" class="doc-chip doc-chip-pdf">
+                                            <span class="doc-ext">PDF</span>
+                                            <span>Reporte de prácticas</span>
+                                        </a>
+                                    </div>
+
+                                    <div class="exp-actions">
+                                        <button class="text-link-btn open-exp-modal-btn" data-exp="exp-practicas-1"
+                                            type="button">
+                                            <span>Ver detalles</span>
+                                            <svg width="15" height="15" fill="none" viewBox="0 0 24 24"
+                                                stroke="currentColor" aria-hidden="true">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="exp-card" data-category="internacional">
+                                <div class="exp-card-top">
+                                    <span class="category-pill category-internacional">Internacional</span>
+                                    <span class="exp-period">2025</span>
+                                </div>
+
+                                <div class="exp-card-body">
+                                    <h3 class="exp-title">Colaboración Internacional Interinstitucional (COIL / Proyecto
+                                        Conjunto)</h3>
+                                    <p class="exp-org">Universidad Veracruzana · Institución Aliada (Personalizar)</p>
+                                    <p class="exp-summary">
+                                        Trabajo colaborativo en equipo internacional para el diagnóstico tecnológico y
+                                        diseño de una propuesta digital con enfoque intercultural, comunicación remota y
+                                        entregas estructuradas.
+                                    </p>
+
+                                    <div class="exp-tags">
+                                        <span class="mini-tag">Trabajo Multicultural</span>
+                                        <span class="mini-tag">Gestión de TI</span>
+                                        <span class="mini-tag">Propuesta Digital</span>
+                                    </div>
+                                </div>
+
+                                <div class="exp-card-footer">
+                                    <div class="doc-attachments">
+                                        <a href="documentos/colaboracion-internacional-memoria.docx" download
+                                            class="doc-chip doc-chip-docx">
+                                            <span class="doc-ext">DOCX</span>
+                                            <span>Memoria del proyecto</span>
+                                        </a>
+                                        <a href="documentos/ColabInter.pdf" target="_blank" rel="noopener noreferrer"
+                                            class="doc-chip doc-chip-pdf">
+                                            <span class="doc-ext">PDF</span>
+                                            <span>Constancia</span>
+                                        </a>
+                                    </div>
+
+                                    <div class="exp-actions">
+                                        <button class="text-link-btn open-exp-modal-btn" data-exp="exp-internacional-1"
+                                            type="button">
+                                            <span>Ver detalles</span>
+                                            <svg width="15" height="15" fill="none" viewBox="0 0 24 24"
+                                                stroke="currentColor" aria-hidden="true">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="exp-card" data-category="proyectos">
+                                <div class="exp-card-top">
+                                    <span class="category-pill category-proyectos">Proyectos</span>
+                                    <span class="exp-period">2025</span>
+                                </div>
+
+                                <div class="exp-card-body">
+                                    <h3 class="exp-title">Sistema Web y Base de Datos para Gestión Organizacional</h3>
+                                    <p class="exp-org">Proyecto Académico / Aplicado</p>
+                                    <p class="exp-summary">
+                                        Diseño e implementación de una aplicación web full-stack con modelo relacional
+                                        normalizado, control de usuarios y generación de reportes para agilizar el
+                                        seguimiento interno.
+                                    </p>
+
+                                    <div class="exp-tags">
+                                        <span class="mini-tag">Full-Stack</span>
+                                        <span class="mini-tag">SQL</span>
+                                        <span class="mini-tag">Arquitectura Web</span>
+                                    </div>
+                                </div>
+
+                                <div class="exp-card-footer">
+                                    <div class="doc-attachments">
+                                        <a href="documentos/proyecto-sistema-web-documentacion.pdf" target="_blank"
+                                            rel="noopener noreferrer" class="doc-chip doc-chip-pdf">
+                                            <span class="doc-ext">PDF</span>
+                                            <span>Documentación técnica</span>
+                                        </a>
+                                    </div>
+
+                                    <div class="exp-actions">
+                                        <button class="text-link-btn open-exp-modal-btn" data-exp="exp-proyecto-1"
+                                            type="button">
+                                            <span>Ver detalles</span>
+                                            <svg width="15" height="15" fill="none" viewBox="0 0 24 24"
+                                                stroke="currentColor" aria-hidden="true">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </button>
+                                        <a href="https://github.com/YahirCzMs26" target="_blank"
+                                            rel="noopener noreferrer" class="secondary-link">
+                                            Repositorio
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="exp-card" data-category="proyectos">
+                                <div class="exp-card-top">
+                                    <span class="category-pill category-proyectos">Proyectos</span>
+                                    <span class="exp-period">2024 – 2025</span>
+                                </div>
+
+                                <div class="exp-card-body">
+                                    <h3 class="exp-title">Prototipo de Monitoreo IoT sobre Entorno Linux</h3>
+                                    <p class="exp-org">Proyecto Tecnológico</p>
+                                    <p class="exp-summary">
+                                        Integración de sensores, captura automatizada de lecturas y servidor ligero en
+                                        Linux para consultar el estado del entorno en tiempo real y almacenar registros
+                                        históricos.
+                                    </p>
+
+                                    <div class="exp-tags">
+                                        <span class="mini-tag">IoT</span>
+                                        <span class="mini-tag">Linux</span>
+                                        <span class="mini-tag">Automatización</span>
+                                    </div>
+                                </div>
+
+                                <div class="exp-card-footer">
+                                    <div class="doc-attachments">
+                                        <a href="documentos/proyecto-iot-especificacion.docx" download
+                                            class="doc-chip doc-chip-docx">
+                                            <span class="doc-ext">DOCX</span>
+                                            <span>Especificación del proyecto</span>
+                                        </a>
+                                    </div>
+
+                                    <div class="exp-actions">
+                                        <button class="text-link-btn open-exp-modal-btn" data-exp="exp-proyecto-2"
+                                            type="button">
+                                            <span>Ver detalles</span>
+                                            <svg width="15" height="15" fill="none" viewBox="0 0 24 24"
+                                                stroke="currentColor" aria-hidden="true">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                    d="M9 5l7 7-7 7" />
+                                            </svg>
+                                        </button>
+                                        <a href="https://github.com/YahirCzMs26" target="_blank"
+                                            rel="noopener noreferrer" class="secondary-link">
+                                            Repositorio
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+                        <button type="button" class="carousel-arrow carousel-next" id="exp-next-btn"
+                            aria-label="Ver siguientes experiencias" title="Siguientes">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                    d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="carousel-status" id="exp-carousel-status" aria-live="polite">
+                        <span class="carousel-counter" id="exp-carousel-counter"></span>
+                        <div class="carousel-dots" id="exp-carousel-dots" aria-hidden="true"></div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="distinciones">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-kicker">03 · Reconocimientos</span>
+                    <h2 class="section-title">Distinciones</h2>
+                    <p class="section-subtitle">
+                        Notas laudatorias, certificados y constancias que respaldan mi desempeño académico y formación
+                        continua.
+                    </p>
+                </div>
+
+                <div class="filter-bar filter-bar-distinctions" role="tablist" aria-label="Filtrar distinciones">
+                    <button class="distinction-filter-btn active" data-distinction-filter="all" type="button" role="tab"
+                        aria-selected="true">Todas</button>
+                    <button class="distinction-filter-btn" data-distinction-filter="laudatoria" type="button" role="tab"
+                        aria-selected="false">Notas laudatorias</button>
+                    <button class="distinction-filter-btn" data-distinction-filter="certificado" type="button"
+                        role="tab" aria-selected="false">Certificados</button>
+                    <button class="distinction-filter-btn" data-distinction-filter="constancia" type="button" role="tab"
+                        aria-selected="false">Constancias</button>
+                </div>
+
+                <div class="cards-carousel" id="distinctions-carousel">
+
+                    <div class="carousel-stage">
+                        <button type="button" class="carousel-arrow carousel-prev" id="dist-prev-btn"
+                            aria-label="Ver distinciones anteriores" title="Anteriores">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                    d="M15 19l-7-7 7-7" />
+                            </svg>
+                        </button>
+
+                        <div class="distinctions-grid" id="distinctions-grid">
+
+                            <article class="distinction-card" data-distinction-type="laudatoria">
+                                <button type="button" class="distinction-thumb-btn open-lightbox-btn"
+                                    data-lightbox-src="imagenes/NotaLaudatoriaSexto.jpg"
+                                    data-lightbox-title="Nota Laudatoria por Desempeño Académico — Universidad Veracruzana"
+                                    aria-label="Ampliar imagen de nota laudatoria">
+                                    <img src="imagenes/NotaLaudatoriaSexto.jpg" alt="Vista previa de nota laudatoria"
+                                        class="distinction-img" loading="lazy">
+                                    <span class="thumb-badge">Ampliar</span>
+                                </button>
+
+                                <div class="distinction-body">
+                                    <div class="distinction-meta">
+                                        <span class="category-pill category-laudatoria">Nota laudatoria</span>
+                                        <span class="exp-period">2026</span>
+                                    </div>
+                                    <h3 class="distinction-title">Nota Laudatoria por Alto Desempeño Académico</h3>
+                                    <p class="distinction-issuer">Universidad Veracruzana · Facultad / Entidad Académica
+                                    </p>
+                                    <p class="distinction-desc">
+                                        Reconocimiento otorgado por aprovechamiento sobresaliente y dedicación durante
+                                        el periodo escolar correspondiente.
+                                    </p>
+                                    <div class="distinction-footer">
+                                        <button type="button" class="text-link-btn open-lightbox-btn"
+                                            data-lightbox-src="imagenes/NotaLaudatoriaSexto.jpg"
+                                            data-lightbox-title="Nota Laudatoria por Destacado Desempeño Académico — Universidad Veracruzana">
+                                            <span>Ver reconocimiento</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="distinction-card" data-distinction-type="certificado">
+                                <button type="button" class="distinction-thumb-btn open-lightbox-btn"
+                                    data-lightbox-src="imagenes/distincion-certificado.jpg"
+                                    data-lightbox-title="Certificado en Administración de Sistemas / Desarrollo"
+                                    aria-label="Ampliar imagen de certificado">
+                                    <img src="imagenes/distincion-certificado.jpg" alt="Vista previa de certificado"
+                                        class="distinction-img" loading="lazy">
+                                    <span class="thumb-badge">Ampliar JPG</span>
+                                </button>
+
+                                <div class="distinction-body">
+                                    <div class="distinction-meta">
+                                        <span class="category-pill category-certificado">Certificado</span>
+                                        <span class="exp-period">2025</span>
+                                    </div>
+                                    <h3 class="distinction-title">Certificado en Administración de Sistemas / Desarrollo
+                                    </h3>
+                                    <p class="distinction-issuer">Institución o Plataforma Emisora (Personalizar)</p>
+                                    <p class="distinction-desc">
+                                        Acreditación de competencias prácticas en administración de entornos
+                                        tecnológicos, control de versiones y buenas prácticas de desarrollo.
+                                    </p>
+                                    <div class="distinction-footer">
+                                        <button type="button" class="text-link-btn open-lightbox-btn"
+                                            data-lightbox-src="imagenes/distincion-certificado.jpg"
+                                            data-lightbox-title="Certificado en Administración de Sistemas / Desarrollo">
+                                            <span>Ver certificado (.jpg)</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="distinction-card" data-distinction-type="constancia">
+                                <div class="distinction-pdf-preview" aria-hidden="true">
+                                    <svg width="36" height="36" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                    <span>Documento oficial en PDF</span>
+                                </div>
+
+                                <div class="distinction-body">
+                                    <div class="distinction-meta">
+                                        <span class="category-pill category-constancia">Constancia</span>
+                                        <span class="exp-period">2024</span>
+                                    </div>
+                                    <h3 class="distinction-title">Constancia de Participación en Evento / Taller
+                                        Tecnológico</h3>
+                                    <p class="distinction-issuer">Universidad Veracruzana / Organismo Emisor
+                                        (Personalizar)</p>
+                                    <p class="distinction-desc">
+                                        Participación activa en actividades académicas, ponencias o talleres enfocados
+                                        en innovación y tecnologías de información.
+                                    </p>
+                                    <div class="distinction-footer">
+                                        <a href="documentos/constancia-distincion-ejemplo.pdf" target="_blank"
+                                            rel="noopener noreferrer" class="doc-chip doc-chip-pdf">
+                                            <span class="doc-ext">PDF</span>
+                                            <span>Ver constancia</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="distinction-card" data-distinction-type="constancia">
+                                <div class="distinction-pdf-preview" aria-hidden="true">
+                                    <svg width="36" height="36" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                                    </svg>
+                                    <span>Documento oficial en PDF</span>
+                                </div>
+
+                                <div class="distinction-body">
+                                    <div class="distinction-meta">
+                                        <span class="category-pill category-constancia">Constancia</span>
+                                        <span class="exp-period">2024</span>
+                                    </div>
+                                    <h3 class="distinction-title">Constancia de Curso en Bases de Datos y Control de
+                                        Versiones</h3>
+                                    <p class="distinction-issuer">Institución / Entidad Formadora (Personalizar)</p>
+                                    <p class="distinction-desc">
+                                        Formación complementaria en modelado relacional, consultas SQL y flujos de
+                                        trabajo colaborativos con Git.
+                                    </p>
+                                    <div class="distinction-footer">
+                                        <a href="documentos/constancia-curso-ejemplo.pdf" target="_blank"
+                                            rel="noopener noreferrer" class="doc-chip doc-chip-pdf">
+                                            <span class="doc-ext">PDF</span>
+                                            <span>Ver constancia</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+                        <button type="button" class="carousel-arrow carousel-next" id="dist-next-btn"
+                            aria-label="Ver siguientes distinciones" title="Siguientes">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"
+                                    d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="carousel-status" id="dist-carousel-status" aria-live="polite">
+                        <span class="carousel-counter" id="dist-carousel-counter"></span>
+                        <div class="carousel-dots" id="dist-carousel-dots" aria-hidden="true"></div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section section-tinted" id="contacto">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="section-kicker">04 · Comunicación</span>
+                    <h2 class="section-title">Contacto</h2>
+                    <p class="section-subtitle">
+                        Si deseas conversar sobre una vacante, entrevista o colaboración, puedes escribirme directamente
+                        mediante el formulario o a través de cualquiera de mis canales.
+                    </p>
+                </div>
+
+                <div class="contact-layout">
+
+                    <div class="contact-direct-card">
+                        <h3 class="contact-card-title">Medios de contacto directo</h3>
+                        <p class="contact-card-intro">
+                            Cada enlace abre directamente la aplicación o plataforma correspondiente para facilitar el
+                            contacto.
+                        </p>
+
+                        <ul class="contact-list">
+
+                            <li>
+                                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=cortezmoralesk55@gmail.com&amp;su=Contacto%20profesional"
+                                    target="_blank" rel="noopener noreferrer" class="contact-row">
+                                    <span class="contact-icon icon-gmail" aria-hidden="true">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z" />
+                                        </svg>
+                                    </span>
+                                    <span class="contact-row-text">
+                                        <span class="contact-row-label">Gmail</span>
+                                        <span class="contact-row-value">cortezmoralesk55@gmail.com</span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://wa.me/522781155197?text=Hola%20Kevin%2C%20vi%20tu%20p%C3%A1gina%20personal%20y%20me%20gustar%C3%ADa%20ponerme%20en%20contacto."
+                                    target="_blank" rel="noopener noreferrer" class="contact-row">
+                                    <span class="contact-icon icon-whatsapp" aria-hidden="true">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12.031 2C6.508 2 2.016 6.492 2.016 12.016c0 1.766.462 3.49 1.34 5.008L2 22l5.109-1.339a9.978 9.978 0 0 0 4.922 1.295h.004c5.522 0 10.015-4.493 10.015-10.016C22.05 6.418 17.554 2 12.031 2zm5.825 14.23c-.248.698-1.44 1.334-1.99 1.416-.512.076-1.158.108-1.87-.118-.433-.138-.988-.321-1.698-.628-2.989-1.29-4.941-4.307-5.091-4.506-.149-.199-1.214-1.616-1.214-3.083 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.794-.373.199 0 .397.002.571.01.184.009.43-.07.673.513.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.773 1.275 1.66 2.066 1.14 1.017 2.101 1.332 2.399 1.481.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.397-.248.67-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.173 1.417z" />
+                                        </svg>
+                                    </span>
+                                    <span class="contact-row-text">
+                                        <span class="contact-row-label">WhatsApp / Teléfono</span>
+                                        <span class="contact-row-value">+52 278 115 5197</span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.linkedin.com/in/yahircz" target="_blank" rel="noopener noreferrer"
+                                    class="contact-row">
+                                    <span class="contact-icon icon-linkedin" aria-hidden="true">
+                                        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                                        </svg>
+                                    </span>
+                                    <span class="contact-row-text">
+                                        <span class="contact-row-label">LinkedIn</span>
+                                        <span class="contact-row-value">linkedin.com/in/yahircz</span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://github.com/YahirCzMs26" target="_blank" rel="noopener noreferrer"
+                                    class="contact-row">
+                                    <span class="contact-icon icon-github" aria-hidden="true">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                            <path
+                                                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                                        </svg>
+                                    </span>
+                                    <span class="contact-row-text">
+                                        <span class="contact-row-label">GitHub</span>
+                                        <span class="contact-row-value">github.com/YahirCzMs26</span>
+                                    </span>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <h3 class="contact-card-title">Enviar un mensaje por correo</h3>
+                        <p class="contact-card-intro">
+                            Completa los campos y el mensaje llegará directamente a mi bandeja de Gmail.
+                        </p>
+
+                        <form id="contact-form" action="https://formsubmit.co/cortezmoralesk55@gmail.com" method="POST">
+                            <input type="hidden" name="_subject"
+                                value="Nuevo mensaje desde tu página personal (GitHub Pages)">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off"
+                                aria-hidden="true">
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nombre" class="form-label">Nombre completo *</label>
+                                    <input type="text" id="nombre" name="nombre" class="form-control"
+                                        placeholder="Ej. Lic. Ana Martínez" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="correo" class="form-label">Correo electrónico *</label>
+                                    <input type="email" id="correo" name="email" class="form-control"
+                                        placeholder="contacto@empresa.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="asunto" class="form-label">Asunto *</label>
+                                <input type="text" id="asunto" name="asunto" class="form-control"
+                                    placeholder="Ej. Oportunidad laboral o entrevista" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mensaje" class="form-label">Mensaje *</label>
+                                <textarea id="mensaje" name="mensaje" class="form-control" rows="5"
+                                    placeholder="Escribe los detalles de la vacante, proyecto o propuesta..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                                <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                                    aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                                </svg>
+                                <span>Enviar mensaje</span>
+                            </button>
+
+                            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <div class="footer-brand-row">
+                        <span class="brand-mark brand-mark-sm" aria-hidden="true">
+                            <img src="imagenes/logo-yc.jpg" alt="Logo YC" class="brand-logo-img">
+                        </span>
+                        <div>
+                            <h2 class="footer-name">Kevin Yahir Cortez Morales</h2>
+                            <p class="footer-role">Lic. en Tecnologías de Información en las Organizaciones</p>
+                        </div>
+                    </div>
+                    <p class="footer-note">
+                        Página personal de presentación profesional alojada en GitHub Pages.
+                    </p>
+                </div>
+
+                <div class="footer-nav-col">
+                    <h3 class="footer-heading">Secciones</h3>
+                    <ul class="footer-nav-list">
+                        <li><a href="#sobre-mi">Sobre mí</a></li>
+                        <li><a href="#experiencia">Experiencia</a></li>
+                        <li><a href="#distinciones">Distinciones</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-social-col">
+                    <h3 class="footer-heading">Redes y contacto</h3>
+
+                    <ul class="footer-social-list">
+
+                        <li>
+                            <a href="https://github.com/YahirCzMs26" target="_blank" rel="noopener noreferrer"
+                                class="footer-social-item" aria-label="Abrir perfil de GitHub de Kevin Cortez">
+                                <span class="footer-social-logo logo-github" aria-hidden="true">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+                                    </svg>
+                                </span>
+                                <span class="footer-social-info">
+                                    <span class="footer-social-name">GitHub</span>
+                                    <span class="footer-social-detail">github.com/YahirCzMs26</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.linkedin.com/in/yahircz" target="_blank" rel="noopener noreferrer"
+                                class="footer-social-item" aria-label="Abrir perfil de LinkedIn">
+                                <span class="footer-social-logo logo-linkedin" aria-hidden="true">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                                    </svg>
+                                </span>
+                                <span class="footer-social-info">
+                                    <span class="footer-social-name">LinkedIn</span>
+                                    <span class="footer-social-detail">linkedin.com/in/yahircz</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://wa.me/522781155197?text=Hola%20Kevin%2C%20te%20contacto%20desde%20tu%20p%C3%A1gina%20personal."
+                                target="_blank" rel="noopener noreferrer" class="footer-social-item"
+                                aria-label="Enviar mensaje por WhatsApp">
+                                <span class="footer-social-logo logo-whatsapp" aria-hidden="true">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12.031 2C6.508 2 2.016 6.492 2.016 12.016c0 1.766.462 3.49 1.34 5.008L2 22l5.109-1.339a9.978 9.978 0 0 0 4.922 1.295h.004c5.522 0 10.015-4.493 10.015-10.016C22.05 6.418 17.554 2 12.031 2zm5.825 14.23c-.248.698-1.44 1.334-1.99 1.416-.512.076-1.158.108-1.87-.118-.433-.138-.988-.321-1.698-.628-2.989-1.29-4.941-4.307-5.091-4.506-.149-.199-1.214-1.616-1.214-3.083 0-1.466.768-2.187 1.041-2.485.273-.298.596-.373.794-.373.199 0 .397.002.571.01.184.009.43-.07.673.513.248.596.844 2.062.918 2.211.075.149.124.323.025.522-.099.199-.149.323-.298.497-.149.174-.313.389-.447.522-.149.149-.304.31-.131.608.174.298.773 1.275 1.66 2.066 1.14 1.017 2.101 1.332 2.399 1.481.298.149.472.124.646-.075.174-.199.745-.869.944-1.167.199-.298.397-.248.67-.149.273.099 1.739.82 2.037.969.298.149.497.224.571.348.075.124.075.72-.173 1.417z" />
+                                    </svg>
+                                </span>
+                                <span class="footer-social-info">
+                                    <span class="footer-social-name">WhatsApp</span>
+                                    <span class="footer-social-detail">+52 278 1155197</span>
+                                </span>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=cortezmoralesk55@gmail.com"
+                                target="_blank" rel="noopener noreferrer" class="footer-social-item"
+                                aria-label="Abrir Gmail para enviar correo electrónico">
+                                <span class="footer-social-logo logo-gmail" aria-hidden="true">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z" />
+                                    </svg>
+                                </span>
+                                <span class="footer-social-info">
+                                    <span class="footer-social-name">Gmail</span>
+                                    <span class="footer-social-detail">cortezmoralesk55@gmail.com</span>
+                                </span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Kevin Yahir Cortez Morales. Todos los derechos reservados.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="experience-modal" role="dialog" aria-modal="true" aria-labelledby="exp-modal-title"
+        hidden>
+        <div class="modal-dialog">
+            <button class="modal-close" id="exp-modal-close" type="button" aria-label="Cerrar ventana">&times;</button>
+
+            <div class="modal-top-meta">
+                <span class="category-pill" id="exp-modal-category">Categoría</span>
+                <span class="exp-period" id="exp-modal-period"></span>
+            </div>
+
+            <h3 class="modal-title" id="exp-modal-title">Título</h3>
+            <p class="modal-org" id="exp-modal-org"></p>
+            <p class="modal-lead" id="exp-modal-summary"></p>
+
+            <div class="modal-detail-box">
+                <div class="modal-detail-item">
+                    <h4>Contexto y objetivo</h4>
+                    <p id="exp-modal-context"></p>
+                </div>
+                <div class="modal-detail-item">
+                    <h4>Actividades y solución aplicada</h4>
+                    <p id="exp-modal-solution"></p>
+                </div>
+                <div class="modal-detail-item">
+                    <h4>Resultados y aprendizajes</h4>
+                    <p id="exp-modal-results"></p>
+                </div>
+            </div>
+
+            <div class="modal-section">
+                <h4 class="modal-label">Herramientas y competencias</h4>
+                <div class="exp-tags" id="exp-modal-tags"></div>
+            </div>
+
+            <div class="modal-section">
+                <h4 class="modal-label">Documentos de respaldo</h4>
+                <div class="doc-attachments" id="exp-modal-docs"></div>
+            </div>
         </div>
     </div>
 
+    <div class="modal-overlay lightbox-overlay" id="image-lightbox" role="dialog" aria-modal="true"
+        aria-labelledby="lightbox-caption" hidden>
+        <div class="lightbox-dialog">
+            <div class="lightbox-header">
+                <h3 class="lightbox-caption" id="lightbox-caption">Documento</h3>
+                <div class="lightbox-header-actions">
+                    <a id="lightbox-open-raw" href="#" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline btn-sm">
+                        Abrir original
+                    </a>
+                    <button class="modal-close modal-close-inline" id="lightbox-close" type="button"
+                        aria-label="Cerrar visor">&times;</button>
+                </div>
+            </div>
+            <div class="lightbox-body">
+                <img id="lightbox-img" src="" alt="" class="lightbox-image">
+            </div>
+        </div>
+    </div>
+
+    <button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Volver al inicio"
+        title="Subir al inicio">
+        <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script src="assets/js/main.js"></script>
 </body>
+
 </html>

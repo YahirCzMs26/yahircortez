@@ -1,0 +1,40 @@
+CARPETA DE DOCUMENTOS DEL SITIO WEB (documentos/)
+=================================================
+
+Coloca aquí los archivos .pdf y .docx de respaldo que se enlazan desde tu página web.
+Si guardas tus archivos con los nombres indicados abajo, los botones funcionarán
+de inmediato; si prefieres usar otros nombres, actualízalos en los comentarios guía
+de index.html y assets/js/main.js:
+
+PORTADA (opcional):
+- cv-yahir-cortez.pdf
+  -> Currículum Vitae en formato PDF para descarga directa.
+
+SECCIÓN EXPERIENCIA:
+- practicas-profesionales-reporte.pdf
+  -> Reporte o constancia de prácticas profesionales (PDF).
+
+- colaboracion-internacional-memoria.docx
+  -> Memoria o documento de respaldo de colaboración internacional (Word .docx).
+
+- colaboracion-internacional-resumen.pdf
+  -> Resumen ejecutivo o constancia complementaria (PDF).
+
+- proyecto-sistema-web-documentacion.pdf
+  -> Documentación de proyecto desarrollado (PDF).
+
+- proyecto-iot-especificacion.docx
+  -> Documento técnico o memoria de proyecto IoT (Word .docx).
+
+SECCIÓN DISTINCIONES (para constancias/certificados en PDF):
+- constancia-distincion-ejemplo.pdf
+  -> Constancia de participación en formato PDF.
+
+- constancia-curso-ejemplo.pdf
+  -> Constancia adicional de ejemplo en formato PDF (4.ª tarjeta para navegar en Distinciones).
+
+Sugerencia para GitHub Pages:
+- Usa nombres de archivo en minúsculas, sin espacios ni acentos
+  (por ejemplo: reporte-practicas-2026.pdf).
+- Los archivos .pdf se abren en una nueva pestaña y también pueden descargarse.
+- Los archivos .docx se descargan directamente al dispositivo del reclutador.

@@ -1,0 +1,24 @@
+CARPETA DE IMÁGENES DEL SITIO WEB (imagenes/)
+=============================================
+
+Coloca aquí las fotografías e imágenes que se mostrarán en tu página web.
+Si conservas exactamente estos nombres de archivo, se actualizarán automáticamente
+sin tener que cambiar las rutas en index.html (también puedes usar otros nombres
+y actualizarlos en los lugares marcados con comentarios en index.html):
+
+1. foto-perfil.jpg
+   -> Fotografía personal mostrada en la sección "Sobre mí".
+
+2. constancia-academica.jpg
+   -> Imagen de tu constancia de avance crediticio (o trámite de título)
+      mostrada debajo de tu fotografía personal en la sección "Sobre mí".
+
+3. distincion-nota-laudatoria.jpg
+   -> Imagen de ejemplo para una nota laudatoria en la sección "Distinciones".
+
+4. distincion-certificado.jpg
+   -> Imagen de ejemplo para un certificado en la sección "Distinciones".
+
+Sugerencia:
+- Procura usar nombres sin espacios ni acentos (por ejemplo: mi-constancia.jpg)
+  para evitar problemas al publicar en GitHub Pages.
